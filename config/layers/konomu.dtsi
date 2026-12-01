@@ -1,7 +1,7 @@
 
 k_base {
     bindings = <
-&kp BSPC   &kp F      &kp D      &kp N     &kp I     &kp G        &kp G       &kp I      &kp N        &kp D      &kp F       &kp BSPC
+&none      &kp F      &kp D      &kp N     &kp I     &kp G        &kp G       &kp I      &kp N        &kp D      &kp F       &none
 &kp LCTRL  &kp S      &kp T      &kp H     &kp E     &kp O        &kp O       &kp E      &kp H        &kp T      &kp S       &kp RCTRL
 &kp LSHFT  &kp C      &kp W      &kp R     &kp A     &kp U        &kp U       &kp A      &kp R        &kp W      &kp C       &kp RSHFT
                                  &kp LGUI  &mo 6     &kp SPACE    &kp SPACE   &mo 6      &kp RGUI
@@ -10,10 +10,10 @@ k_base {
 
 k_sec {
     bindings = <
-&kp TAB    &kp J     &kp K     &kp M       &kp SQT   &kp MINUS    &kp MINUS   &kp SQT     &kp M       &kp K      &kp J       &kp TAB
+&none      &kp J     &kp K     &kp M       &kp SQT   &kp MINUS    &kp MINUS   &kp SQT     &kp M       &kp K      &kp J       &none
 &kp LCTRL  &kp Y     &kp P     &kp L       &kp DOT   &kp Q        &kp Q       &kp DOT     &kp L       &kp P      &kp Y       &kp RCTRL
-&kp LSHFT  &kp X     &kp B     &kp V       &kp COMMA &kp Z        &kp Z       &kp COMMA   &kp V       &kp B      &kp X       &kp RSHFT
-                               &kp LGUI    &none     &kp RET      &kp RET     &none       &kp RGUI
+&none      &kp X     &kp B     &kp V       &kp COMMA &kp Z        &kp Z       &kp COMMA   &kp V       &kp B      &kp X       &none
+                               &kp LGUI    &none     &kp LSHFT    &kp RSHFT   &none       &kp RGUI
     >;
 };
 

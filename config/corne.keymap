@@ -31,25 +31,57 @@
     combos {
         compatible = "zmk,combos";
         timeout-ms = <50>; // How fast the keys must be pressed together
-        combo_esc_left {
+        esc_l {
             timeout-ms = <50>;
             key-positions = <27 28>;
             bindings = <&kp ESC>;
         };
-        combo_esc_right {
+        esc_r {
             timeout-ms = <50>;
             key-positions = <31 32>;
             bindings = <&kp ESC>;
         };
-        toggle_nav_combo {
+        ret_r {
+            timeout-ms = <50>;
+            key-positions = <32 33>;
+            bindings = <&kp RET>;
+        };
+       ret_l {
+            timeout-ms = <50>;
+            key-positions = <26 27>;
+            bindings = <&kp RET>;
+        };
+
+        bpsc_r {
+            timeout-ms = <50>;
+            key-positions = <33 34>;
+            bindings = <&kp BSPC>;
+        };
+        bpsc_l {
+            timeout-ms = <50>;
+            key-positions = <25 26>;
+            bindings = <&kp BSPC>;
+        };
+        tab_l {
+            timeout-ms = <50>;
+            key-positions = <28 29>;
+            bindings = <&kp TAB>;
+        };
+        tab_r {
+            timeout-ms = <50>;
+            key-positions = <30 31>;
+            bindings = <&kp TAB>;
+        };
+
+        mo_nav {
             timeout-ms = <50>;
             key-positions = <38 39>; // Replace with the indices of your two keys
-            bindings = <&mo 4>;
+            bindings = <&mo 3>;
         };
-        toggle_layer_combo {
+        mo_layer {
             timeout-ms = <50>;
             key-positions = <37 40>; // Replace with the indices of your two keys
-            bindings = <&mo 7>;
+            bindings = <&mo 4>;
         };
         /*
         combo_double_space_td {
@@ -68,38 +100,33 @@
             bindings = <&mo 2>;
         };
         */
-        combo_bspc {
-            timeout-ms = <50>;
-            key-positions = <12 19>;
-            bindings = <&kp BSPC>;
-        };
-        combo_base_l {
+        base_l {
             timeout-ms = <50>;
             key-positions = <13 14 15 16>;
             bindings = <&to 0>;
         };
-        combo_base_r {
+        base_r {
             timeout-ms = <50>;
             key-positions = <18 19 20 21>;
             bindings = <&to 0>;
         };
 
-        combo_ko_r {
+        ko_r {
             timeout-ms = <50>;
             key-positions = <7 8>;
             bindings = <&to 5>;
         };
-        combo_ko_l {
+        ko_l {
             timeout-ms = <50>;
             key-positions = <3 4>;
             bindings = <&to 5>;
         };
-        combo_mouse_l {
+        mouse_l {
             timeout-ms = <50>;
             key-positions = <16 17>;
             bindings = <&to 9>;
         };
-        combo_mouse_r {
+        mouse_r {
             timeout-ms = <50>;
             key-positions = <18 19>;
             bindings = <&to 9>;
