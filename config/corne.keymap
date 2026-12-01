@@ -33,44 +33,54 @@
         timeout-ms = <50>; // How fast the keys must be pressed together
         esc_l {
             timeout-ms = <50>;
-            key-positions = <27 28>;
+            key-positions = <28 29>;
             bindings = <&kp ESC>;
         };
         esc_r {
             timeout-ms = <50>;
-            key-positions = <31 32>;
+            key-positions = <30 31>;
             bindings = <&kp ESC>;
         };
         ret_r {
             timeout-ms = <50>;
-            key-positions = <32 33>;
+            key-positions = <34 35>;
             bindings = <&kp RET>;
         };
        ret_l {
             timeout-ms = <50>;
-            key-positions = <26 27>;
+            key-positions = <24 25>;
             bindings = <&kp RET>;
         };
 
-        bpsc_r {
+        tab_r {
             timeout-ms = <50>;
             key-positions = <33 34>;
-            bindings = <&kp BSPC>;
-        };
-        bpsc_l {
-            timeout-ms = <50>;
-            key-positions = <25 26>;
-            bindings = <&kp BSPC>;
+            bindings = <&kp TAB>;
         };
         tab_l {
             timeout-ms = <50>;
-            key-positions = <28 29>;
+            key-positions = <25 26>;
             bindings = <&kp TAB>;
         };
-        tab_r {
+        bspc_l {
             timeout-ms = <50>;
-            key-positions = <30 31>;
-            bindings = <&kp TAB>;
+            key-positions = <27 28>;
+            bindings = <&kp BSPC>;
+        };
+        bspc_r {
+            timeout-ms = <50>;
+            key-positions = <31 32>;
+            bindings = <&kp BPSC>;
+        };
+        space_r {
+            timeout-ms = <50>;
+            key-positions = <32 33>;
+            bindings = <&kp SPACE>;
+        };
+        space_l {
+            timeout-ms = <50>;
+            key-positions = <26 27>;
+            bindings = <&kp SPACE>;
         };
 
         mo_nav {
@@ -123,12 +133,12 @@
         };
         mouse_l {
             timeout-ms = <50>;
-            key-positions = <16 17>;
+            key-positions = <4 5>;
             bindings = <&to 9>;
         };
         mouse_r {
             timeout-ms = <50>;
-            key-positions = <18 19>;
+            key-positions = <6 7>;
             bindings = <&to 9>;
         };
     };
