@@ -70,7 +70,7 @@
         bspc_r {
             timeout-ms = <50>;
             key-positions = <31 32>;
-            bindings = <&kp BPSC>;
+            bindings = <&kp BSPC>;
         };
         space_r {
             timeout-ms = <50>;
