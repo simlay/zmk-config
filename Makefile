@@ -1,6 +1,16 @@
+# Layer-merge transforms applied between parse and draw (see keymap-drawer-src/TRANSFORM.md).
+# Each --move-layer takes SRC or SRC:FIELD and TARGET or TARGET:FIELD; a field move
+# copies one legend (default tap) into the target layer's corner and drops the source layer.
+TRANSFORM_ARGS = --move-layer symbols base:tr \
+  --move-layer k_base konomu:tl \
+  --move-layer k_sec konomu:tr \
+  --move-layer k_num konomu:bl \
+  --move-layer k_sym konomu:br
+
 render:
 	keymap -c keymap-drawer/config.yaml parse -z ./config/corne.keymap > keymap-drawer/corne.yml
-	keymap draw keymap-drawer/corne.yml > keymap-drawer/corne.svg
+	keymap -c keymap-drawer/config.yaml transform keymap-drawer/corne.yml $(TRANSFORM_ARGS) > keymap-drawer/corne-merged.yml
+	keymap -c keymap-drawer/config.yaml draw keymap-drawer/corne-merged.yml > keymap-drawer/corne.svg
 	trunk build -C ./keymap-drawer/
 
 watch:

@@ -7,10 +7,14 @@ on:
 
 jobs:
   draw:
-    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
+    uses: simlay/keymap-drawer/.github/workflows/draw-zmk.yml@keymap-transform-command
     with:
       keymap_patterns: 'config/*.keymap'
       destination: artifact
+      config_path: keymap-drawer/config.yaml
+      install_branch: keymap-transform-command
+      install_repo: https://github.com/simlay/keymap-drawer.git
+      transform_args: "corne:'--move-layer symbols base:tr --move-layer k_base konomu:tl --move-layer k_sec konomu:tr --move-layer k_num konomu:bl --move-layer k_sym konomu:br'"
 
   deploy:
     needs: draw

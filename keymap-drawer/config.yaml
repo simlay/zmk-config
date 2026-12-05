@@ -162,3 +162,24 @@ parse_config:
     TILDE2: '~'
     UNDER: _
     UNDERSCORE: _
+
+transform_config:
+  # Legend values not worth showing in corner legends of merged layers
+  hidden_corner_legends:
+    - qwerty
+    - "\u25bd"  # ▽ (trans)
+
+draw_config:
+  # NOTE: the whole SVG scales to the viewport, so key_w/key_h only matter
+  # relative to font sizes below. Corner legends read big when font-size is
+  # large relative to key_h (reference: ~25-30%).
+  small_pad: 4
+  svg_extra_style: |
+    /* One accent color per merged source layer (legends are styled by corner position,
+       and each konomu corner maps to exactly one source layer).
+       Note: tr is shared between konomu (k_sec) and the base diagram (symbols). */
+    text.tl, text.tr, text.bl, text.br { font-size: 15px; font-weight: 500; }
+    text.tl { fill: #c678dd; }  /* k_base */
+    text.tr { fill: #61afef; }  /* k_sec, and symbols on the base layer */
+    text.bl { fill: #e5c07b; }  /* k_num */
+    text.br { fill: #98c379; }  /* k_sym */
