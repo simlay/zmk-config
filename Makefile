@@ -4,7 +4,7 @@ render:
 	trunk build -C ./keymap-drawer/
 
 watch:
-	watchexec -w ./config/ 'make render'
+	watchexec -w ./config/ -w keymap-drawer/config.yaml 'make render'
 
 
 get-firmware:

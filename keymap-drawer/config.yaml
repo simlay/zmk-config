@@ -1,6 +1,164 @@
 parse_config:
+  glyph_urls:
+    mdi: https://raw.githubusercontent.com/Templarian/MaterialDesign-SVG/master/svg/{}.svg
   zmk_combos:
     base_l:
       hidden: true
     base_r:
       hidden: true
+  raw_binding_map:
+    '&sys_reset': Reset
+    '&bootloader': Boot
+    '&rst_boot 0 0': {t: Reset, h: Boot}
+    '&swapper': Win Next
+    '&caps_word': Caps Word
+    '&inv_qm': ¿
+    '&ind_bat': Show Batt
+    '&ind_con': Show Conn
+
+    '&kp LC(LG(LEFT))': Desk Left
+    '&kp LC(LG(RIGHT))': Desk Right
+    '&kp LC(TAB)': Tab Right
+    '&kp LC(LS(TAB))': Tab Left
+    '&kp LA(F4)': Win Close
+    '&kp LC(F4)': Tab Close
+    '&kp LS(TAB)': Win Prev
+    '&kp LS(INS)': Paste
+    '&kp LG(L)': Lock
+
+    '&out OUT_USB': Out USB
+    '&out OUT_BLE': Out BLE
+
+    '&bt BT_SEL 0':  { hold: 0, shifted: $$mdi:bluetooth-connect$$ }
+    '&bt BT_SEL 1':  { hold: 1, shifted: $$mdi:bluetooth-connect$$ }
+    '&bt BT_SEL 2':  { hold: 2, shifted: $$mdi:bluetooth-connect$$ }
+    '&bt BT_SEL 3':  { hold: 3, shifted: $$mdi:bluetooth-connect$$ }
+    '&bt BT_SEL 4':  { hold: 4, shifted: $$mdi:bluetooth-connect$$ }
+    '&bt BT_SEL 5':  { hold: 5, shifted: $$mdi:bluetooth-connect$$ }
+    '&bt BT_CLR':    $$mdi:bluetooth-off$$
+
+    "&mmv MOVE_LEFT":  { tap: $$mdi:menu-left$$, shifted: $$mdi:mouse$$ }
+    "&mmv MOVE_RIGHT": { tap: $$mdi:menu-right$$, shifted: $$mdi:mouse$$ }
+    "&mmv MOVE_UP":   $$mdi:mouse-move-up$$
+    "&mmv MOVE_DOWN": $$mdi:mouse-move-down$$
+
+    "&msc SCRL_UP":    { tap: $$mdi:pan-up$$, shifted: $$mdi:mouse-scroll-wheel$$ }
+    "&msc SCRL_DOWN":  { tap: $$mdi:pan-down$$, shifted: $$mdi:mouse-scroll-wheel$$ }
+    "&msc SCRL_LEFT":  { tap: $$mdi:pan-left$$, shifted: $$mdi:mouse-scroll-wheel$$ }
+    "&msc SCRL_RIGHT": { tap: $$mdi:pan-right$$, shifted: $$mdi:mouse-scroll-wheel$$ }
+
+    "&mkp MB1": $$mdi:mouse-left-click-outline$$
+    "&mkp MB2": $$mdi:mouse-right-click-outline$$
+    "&mkp MB3": $$mdi:mouse-scroll-wheel$$
+    "&mkp MB4": $$mdi:undo$$
+    "&mkp MB5": $$mdi:redo$$
+
+
+  zmk_keycode_map:
+    # custom mappings
+    C_VOL_UP: $$mdi:volume-plus$$
+    C_VOL_DN: $$mdi:volume-minuse$$
+    C_MUTE:   $$mdi:volume-mute$$
+    C_BRI_UP: $$mdi:weather-sunset-up$$
+    C_BRI_DN: $$mdi:weather-sunset-down$$
+    C_AL_CALC: Calc
+
+    C_PP:   $$mdi:play-pause$$
+    C_NEXT: $$mdi:skip-next$$
+    C_PREV: $$mdi:skip-previous$$
+
+    LCTRL: $$mdi:apple-keyboard-control$$
+    RCTRL: $$mdi:apple-keyboard-control$$
+    LSHFT: $$mdi:apple-keyboard-shift$$
+    RSHFT: $$mdi:apple-keyboard-shift$$
+    ESC:   $$mdi:keyboard-esc$$
+    SPACE: $$mdi:keyboard-space$$
+    BSPC:  $$mdi:backspace$$
+    RET:   $$mdi:keyboard-return$$
+    TAB: ↹
+    DEL: ⌦
+
+    LGUI: $$mdi:apple-keyboard-command$$
+    RGUI: $$mdi:apple-keyboard-command$$
+    LNLCK: 'Num Lock'
+    RALT: $$mdi:apple-keyboard-option$$
+    LALT: $$mdi:apple-keyboard-option$$
+    # Arrow keys
+    UP: $$mdi:arrow-up-bold$$
+    DOWN: $$mdi:arrow-down-bold$$
+    LEFT: $$mdi:arrow-left-bold$$
+    RIGHT: $$mdi:arrow-right-bold$$
+
+    PG_UP: Page Up
+    PG_DN: Page Down
+    INS: Insert
+    HOME: Home
+    END: End
+    CAPS: Caps Lock
+    PSCRN: Print Scrn
+
+    # defaults
+    AMPERSAND: '&'
+    AMPS: '&'
+    APOS: "'"
+    APOSTROPHE: "'"
+    ASTERISK: '*'
+    ASTRK: '*'
+    AT: '@'
+    AT_SIGN: '@'
+    BACKSLASH: \
+    BSLH: \
+    CARET: ^
+    COLON: ':'
+    COMMA: ','
+    DLLR: $
+    DOLLAR: $
+    DOT: .
+    DOUBLE_QUOTES: '"'
+    DQT: '"'
+    EQUAL: '='
+    EXCL: '!'
+    EXCLAMATION: '!'
+    FSLH: /
+    GRAVE: '`'
+    GREATER_THAN: '>'
+    GT: '>'
+    HASH: '#'
+    LBKT: '['
+    LBRC: '{'
+    LEFT_BRACE: '{'
+    LEFT_BRACKET: '['
+    LEFT_PARENTHESIS: (
+    LESS_THAN: <
+    LPAR: (
+    LT: <
+    MINUS: '-'
+    NON_US_BACKSLASH: \
+    NON_US_BSLH: '|'
+    NON_US_HASH: '#'
+    NUHS: '#'
+    PERCENT: '%'
+    PERIOD: .
+    PIPE: '|'
+    PIPE2: '|'
+    PLUS: +
+    POUND: '#'
+    PRCNT: '%'
+    QMARK: '?'
+    QUESTION: '?'
+    RBKT: ']'
+    RBRC: '}'
+    RIGHT_BRACE: '}'
+    RIGHT_BRACKET: ']'
+    RIGHT_PARENTHESIS: )
+    RPAR: )
+    SEMI: ;
+    SEMICOLON: ;
+    SINGLE_QUOTE: ''''
+    SLASH: /
+    SQT: ''''
+    STAR: '*'
+    TILDE: '~'
+    TILDE2: '~'
+    UNDER: _
+    UNDERSCORE: _

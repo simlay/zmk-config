@@ -44,42 +44,50 @@
         ret_r {
             timeout-ms = <50>;
             key-positions = <34 35>;
+            layers = <5 6 7 8>;
             bindings = <&kp RET>;
         };
        ret_l {
             timeout-ms = <50>;
             key-positions = <24 25>;
+            layers = <5 6 7 8>;
             bindings = <&kp RET>;
         };
 
         tab_r {
             timeout-ms = <50>;
             key-positions = <33 34>;
+            layers = <5 6 7 8>;
             bindings = <&kp TAB>;
         };
         tab_l {
             timeout-ms = <50>;
             key-positions = <25 26>;
+            layers = <5 6 7 8>;
             bindings = <&kp TAB>;
         };
         bspc_l {
             timeout-ms = <50>;
             key-positions = <27 28>;
+            layers = <5 6 7 8>;
             bindings = <&kp BSPC>;
         };
         bspc_r {
             timeout-ms = <50>;
             key-positions = <31 32>;
+            layers = <5 6 7 8>;
             bindings = <&kp BSPC>;
         };
         space_r {
             timeout-ms = <50>;
             key-positions = <32 33>;
+            layers = <5 6 7 8>;
             bindings = <&kp SPACE>;
         };
         space_l {
             timeout-ms = <50>;
             key-positions = <26 27>;
+            layers = <5 6 7 8>;
             bindings = <&kp SPACE>;
         };
 
