@@ -218,3 +218,95 @@ impl TypingTest {
         self.start_new_text(text_display, wpm_display);
     }
 }
+
+/// Browser tests (need a real clock and DOM): run with
+/// `wasm-pack test --headless --chrome`.
+#[cfg(all(test, target_arch = "wasm32"))]
+mod tests {
+    use super::*;
+    use wasm_bindgen::JsCast;
+    use wasm_bindgen_test::*;
+
+    fn elements() -> (Element, HtmlElement) {
+        let document = web_sys::window().unwrap().document().unwrap();
+        let text_display = document.create_element("div").unwrap();
+        let wpm_display: HtmlElement = document
+            .create_element("div")
+            .unwrap()
+            .dyn_into()
+            .unwrap();
+        (text_display, wpm_display)
+    }
+
+    #[wasm_bindgen_test]
+    fn random_text_has_only_known_words() {
+        let mut test = TypingTest::new();
+        test.generate_random_text();
+
+        let words: Vec<&str> = test.current_text.split(' ').collect();
+        assert_eq!(words.len(), TYPING_WORD_COUNT);
+        for word in words {
+            assert!(WORDS.contains(&word), "unexpected word: {word}");
+        }
+    }
+
+    #[wasm_bindgen_test]
+    fn word_times_record_completed_words() {
+        let (td, wp) = elements();
+        let mut test = TypingTest::new();
+        test.submit_custom_text("ab cd", &td, &wp);
+
+        test.handle_key_press('a', &td, &wp);
+        assert!(
+            test.word_times.is_empty(),
+            "a partially typed word should not be recorded"
+        );
+
+        test.handle_key_press('b', &td, &wp);
+        assert_eq!(
+            test.word_times.len(),
+            1,
+            "the word before the space should be recorded once finished"
+        );
+    }
+
+    #[wasm_bindgen_test]
+    fn wpm_ignores_stale_and_over_limit_words() {
+        let (td, wp) = elements();
+        let now = js_sys::Date::now() as u64;
+
+        // One word typed over 30 s, finished 1 s ago -> 1 word / 0.5 min = 2 WPM.
+        let word_times = [(now - 1_000, 30_000)];
+        let text = "x";
+        let char_states = vec![0u8; text.len()];
+        TypingTest::render_text(&td, &wp, 0, &char_states, text, &word_times);
+        assert_eq!(wp.text_content().as_deref(), Some("WPM: 2"));
+
+        // A word that took longer than the per-word limit is ignored.
+        let word_times = [(now, 61_000)];
+        TypingTest::render_text(&td, &wp, 0, &char_states, text, &word_times);
+        assert_eq!(wp.text_content().as_deref(), Some("WPM: 0"));
+
+        // Words older than the typing window are ignored.
+        let word_times = [(now - 200_000, 10_000)];
+        TypingTest::render_text(&td, &wp, 0, &char_states, text, &word_times);
+        assert_eq!(wp.text_content().as_deref(), Some("WPM: 0"));
+    }
+
+    #[wasm_bindgen_test]
+    fn finish_detects_end_of_text() {
+        let (td, wp) = elements();
+        let mut test = TypingTest::new();
+        test.submit_custom_text("ab", &td, &wp);
+
+        test.handle_key_press('a', &td, &wp);
+        assert!(!test.is_finished);
+
+        test.handle_key_press('b', &td, &wp);
+        assert!(test.is_finished, "typing the last character should finish the test");
+
+        // Further input is ignored once finished.
+        test.handle_key_press('c', &td, &wp);
+        assert_eq!(test.position, 2);
+    }
+}

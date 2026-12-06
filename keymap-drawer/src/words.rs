@@ -109,3 +109,36 @@ impl SimpleRng {
         (self.next() % max as u64) as usize
     }
 }
+
+/// Pure-logic tests: runnable with plain `cargo test` on the host.
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn word_list_is_1000_unique_words() {
+        assert_eq!(WORDS.len(), 1000);
+        let mut sorted = WORDS.to_vec();
+        sorted.sort_unstable();
+        let before = sorted.len();
+        sorted.dedup();
+        assert_eq!(sorted.len(), before, "word list should contain no duplicates");
+    }
+
+    #[test]
+    fn rng_is_deterministic_for_a_seed() {
+        let mut a = SimpleRng::new(42);
+        let mut b = SimpleRng::new(42);
+        for _ in 0..100 {
+            assert_eq!(a.next(), b.next());
+        }
+    }
+
+    #[test]
+    fn next_usize_stays_in_range() {
+        let mut rng = SimpleRng::new(7);
+        for _ in 0..1000 {
+            assert!(rng.next_usize(17) < 17);
+        }
+    }
+}

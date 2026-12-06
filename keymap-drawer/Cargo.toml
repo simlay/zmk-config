@@ -8,4 +8,7 @@ edition = "2024"
 console_error_panic_hook = "0.1.7"
 wasm-bindgen = "0.2.130"
 js-sys = "0.3"
-web-sys = { version = "0.3.107", features = ["Window", "Document", "Element", "HtmlElement", "Text", "EventTarget", "KeyboardEvent", "NodeList", "HtmlInputElement", "HtmlButtonElement", "HtmlDivElement", "CssStyleDeclaration", "ScrollIntoViewOptions", "DomRect", "DomTokenList", "Node", "MouseEvent", "Event"] }
+web-sys = { version = "0.3.107", features = ["Window", "Document", "Element", "HtmlElement", "Text", "EventTarget", "KeyboardEvent", "KeyboardEventInit", "NodeList", "HtmlInputElement", "HtmlTextAreaElement", "HtmlButtonElement", "HtmlDivElement", "CssStyleDeclaration", "ScrollIntoViewOptions", "DomRect", "DomTokenList", "Node", "MouseEvent", "MouseEventInit", "Event"] }
+
+[dev-dependencies]
+wasm-bindgen-test = "0.3"

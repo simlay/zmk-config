@@ -1,8 +1,17 @@
 mouse {
     bindings = <
-&none      &none    &msc SCRL_UP    &mmv MOVE_UP    &msc SCRL_DOWN   &mkp MB4      &mkp MB4     &msc SCRL_UP   &mmv MOVE_UP   &msc SCRL_DOWN  &none &none
-&kp LCTRL  &none    &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &mkp MB5      &mkp MB5     &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &none &kp RCTRL
-&kp LGUI   &none    &msc SCRL_LEFT  &none           &msc SCRL_RIGHT  &none         &none        &msc SCRL_LEFT &none          &msc SCRL_RIGHT &none &kp RGUI
-                                    &mkp MB3        &mkp MB2         &mkp MB1      &mkp MB1     &mkp MB2       &mkp MB3
+&kp PG_UP &kp PG_DN &msc SCRL_UP   &mmv MOVE_UP   &msc SCRL_DOWN  &mkp MB4        &mkp MB4       &msc SCRL_UP    &mmv MOVE_UP   &msc SCRL_DOWN  &kp PG_UP &kp PG_DN
+&kp LCTRL &kp UP    &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &mkp MB5        &mkp MB5       &mmv MOVE_LEFT  &mmv MOVE_DOWN &mmv MOVE_RIGHT &kp UP    &kp RCTRL
+&kp LEFT  &kp DOWN  &kp RIGHT      &kp END        &msc SCRL_LEFT  &msc SCRL_RIGHT &msc SCRL_LEFT &msc SCRL_RIGHT &kp END        &kp LEFT        &kp DOWN  &kp RIGHT
+                                   &kp LGUI       &mkp MB2        &mkp MB1        &mkp MB1       &mkp MB2        &kp RGUI
+    >;
+};
+
+misc {
+    bindings = <
+&bt BT_CLR &bt BT_SEL 4    &bt BT_SEL 3    &bt BT_SEL 2     &bt BT_SEL 1    &bt BT_SEL 0  &bt BT_SEL 0 &bt BT_SEL 1  &bt BT_SEL 2 &bt BT_SEL 3  &bt BT_SEL 4  &bt BT_CLR
+&kp C_MUTE &kp C_VOL_UP    &kp C_VOL_DN    &kp C_BRI_UP     &kp C_BRI_DN    &none         &none        &kp C_BRI_DN &kp C_BRI_UP  &kp C_VOL_DN  &kp C_VOL_UP  &kp C_MUTE
+&none      &none           &none           &none            &none           &none         &none        &none         &none        &none         &none         &none
+                                           &none            &none           &none         &none        &none         &none
     >;
 };

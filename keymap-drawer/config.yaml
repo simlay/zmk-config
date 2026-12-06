@@ -2,9 +2,9 @@ parse_config:
   glyph_urls:
     mdi: https://raw.githubusercontent.com/Templarian/MaterialDesign-SVG/master/svg/{}.svg
   zmk_combos:
-    base_l:
+    l_base:
       hidden: true
-    base_r:
+    r_base:
       hidden: true
   raw_binding_map:
     '&sys_reset': Reset
@@ -42,10 +42,10 @@ parse_config:
     "&mmv MOVE_UP":   $$mdi:mouse-move-up$$
     "&mmv MOVE_DOWN": $$mdi:mouse-move-down$$
 
-    "&msc SCRL_UP":    { tap: $$mdi:pan-up$$, shifted: $$mdi:mouse-scroll-wheel$$ }
-    "&msc SCRL_DOWN":  { tap: $$mdi:pan-down$$, shifted: $$mdi:mouse-scroll-wheel$$ }
-    "&msc SCRL_LEFT":  { tap: $$mdi:pan-left$$, shifted: $$mdi:mouse-scroll-wheel$$ }
-    "&msc SCRL_RIGHT": { tap: $$mdi:pan-right$$, shifted: $$mdi:mouse-scroll-wheel$$ }
+    "&msc SCRL_UP":    $$mdi:pan-up$$
+    "&msc SCRL_DOWN":  $$mdi:pan-down$$
+    "&msc SCRL_LEFT":  $$mdi:pan-left$$
+    "&msc SCRL_RIGHT": $$mdi:pan-right$$
 
     "&mkp MB1": $$mdi:mouse-left-click-outline$$
     "&mkp MB2": $$mdi:mouse-right-click-outline$$
@@ -57,11 +57,11 @@ parse_config:
   zmk_keycode_map:
     # custom mappings
     C_VOL_UP: $$mdi:volume-plus$$
-    C_VOL_DN: $$mdi:volume-minuse$$
+    C_VOL_DN: $$mdi:volume-minus$$
     C_MUTE:   $$mdi:volume-mute$$
+
     C_BRI_UP: $$mdi:weather-sunset-up$$
     C_BRI_DN: $$mdi:weather-sunset-down$$
-    C_AL_CALC: Calc
 
     C_PP:   $$mdi:play-pause$$
     C_NEXT: $$mdi:skip-next$$
@@ -80,7 +80,6 @@ parse_config:
 
     LGUI: $$mdi:apple-keyboard-command$$
     RGUI: $$mdi:apple-keyboard-command$$
-    LNLCK: 'Num Lock'
     RALT: $$mdi:apple-keyboard-option$$
     LALT: $$mdi:apple-keyboard-option$$
     # Arrow keys
@@ -88,12 +87,14 @@ parse_config:
     DOWN: $$mdi:arrow-down-bold$$
     LEFT: $$mdi:arrow-left-bold$$
     RIGHT: $$mdi:arrow-right-bold$$
+    LNLCK: 'Num Lock'
 
-    PG_UP: Page Up
-    PG_DN: Page Down
+    PG_UP: $$mdi:page-layout-header$$
+    PG_DN: $$mdi:page-layout-footer$$
+    HOME:  $$mdi:home-outline$$
+    END: 🔚
+
     INS: Insert
-    HOME: Home
-    END: End
     CAPS: Caps Lock
     PSCRN: Print Scrn
 

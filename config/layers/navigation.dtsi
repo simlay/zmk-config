@@ -1,4 +1,4 @@
-navigation {
+old_nav {
     bindings = <
 &none      &msc SCRL_UP    &mmv MOVE_UP    &msc SCRL_DOWN   &mkp MB1        &mkp MB2      &bt BT_SEL 1 &bt BT_SEL 2  &bt BT_SEL 3 &bt BT_SEL 4  &bt BT_SEL 5  &bt BT_CLR
 &kp LCTRL  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &mkp MB3        &mkp MB4      &trans       &kp UP        &trans       &none         &none         &kp RCTRL
