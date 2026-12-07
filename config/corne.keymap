@@ -35,64 +35,68 @@
         esc_r {
             timeout-ms = <50>;
             key-positions = <31 32>;
-            layers = <0 2 5 9>;
+            layers = <0 2 5>;
             bindings = <&kp ESC>;
         };
+        /*
         space_r {
             timeout-ms = <50>;
             key-positions = <19 20>;
-            layers = <0 2 5>;
+            layers = <5>;
             bindings = <&kp SPACE>;
         };
+        */
         bspc_r {
             timeout-ms = <50>;
-            key-positions = <20 21>;
-            layers = <0 2 5>;
+            key-positions = <33 34>;
+            layers = <5>;
             bindings = <&kp BSPC>;
         };
         ret_r {
             timeout-ms = <50>;
             key-positions = <32 33>;
-            layers = <0 2 5>;
+            layers = <5>;
             bindings = <&kp RET>;
         };
         tab_r {
             timeout-ms = <50>;
-            key-positions = <21 22>;
-            layers = <0 2 5>;
+            key-positions = <9 10>;
+            layers = <5>;
             bindings = <&kp TAB>;
         };
 
         esc_l {
             timeout-ms = <50>;
             key-positions = <27 28>;
-            layers = <0 2 5 9>;
+            layers = <0 2 5>;
             bindings = <&kp ESC>;
         };
         ret_l {
             timeout-ms = <50>;
             key-positions = <26 27>;
-            layers = <0 2 5>;
+            layers = <5>;
             bindings = <&kp RET>;
         };
         tab_l {
             timeout-ms = <50>;
-            key-positions = <13 14>;
-            layers = <0 2 5>;
+            key-positions = <1 2>;
+            layers = <5>;
             bindings = <&kp TAB>;
         };
         bspc_l {
             timeout-ms = <50>;
-            key-positions = <14 15>;
-            layers = <0 2 5>;
+            key-positions = <25 26>;
+            layers = <5>;
             bindings = <&kp BSPC>;
         };
+        /*
         space_l {
             timeout-ms = <50>;
             key-positions = <15 16>;
-            layers = <0 2 5>;
+            layers = <5>;
             bindings = <&kp SPACE>;
         };
+        */
 
         mo_nav {
             timeout-ms = <50>;
@@ -132,38 +136,38 @@
         };
         l_pp {
             timeout-ms = <50>;
-            key-positions = <12 13>;
+            key-positions = <13 14>;
             layers = <10>;
             bindings = <&kp C_PP>;
         };
         l_next {
             timeout-ms = <50>;
-            key-positions = <13 14>; // Replace with the indices of your two keys
+            key-positions = <14 15>; // Replace with the indices of your two keys
             layers = <10>;
             bindings = <&kp C_NEXT>;
         };
         l_prev {
             timeout-ms = <50>;
-            key-positions = <14 15>; // Replace with the indices of your two keys
+            key-positions = <15 16>; // Replace with the indices of your two keys
             layers = <10>;
             bindings = <&kp C_PREV>;
         };
 
         r_pp {
             timeout-ms = <50>;
-            key-positions = <22 23>;
+            key-positions = <21 22>;
             layers = <10>;
             bindings = <&kp C_PP>;
         };
         r_next {
             timeout-ms = <50>;
-            key-positions = <21 22>; // Replace with the indices of your two keys
+            key-positions = <20 21>; // Replace with the indices of your two keys
             layers = <10>;
             bindings = <&kp C_NEXT>;
         };
         r_prev {
             timeout-ms = <50>;
-            key-positions = <20 21>; // Replace with the indices of your two keys
+            key-positions = <19 20>; // Replace with the indices of your two keys
             layers = <10>;
             bindings = <&kp C_PREV>;
         };
@@ -205,13 +209,13 @@
         };
         r_misc_mo {
             timeout-ms = <50>;
-            key-positions = <39 40 41>; // Replace with the indices of your two keys
+            key-positions = <35 40 41>; // Replace with the indices of your two keys
             layers = <5>;
             bindings = <&mo 10>;
         };
         l_misc_mo {
             timeout-ms = <50>;
-            key-positions = <36 37 38>; // Replace with the indices of your two keys
+            key-positions = <24 36 37>; // Replace with the indices of your two keys
             layers = <5>;
             bindings = <&mo 10>;
         };

@@ -3,8 +3,8 @@ k_base {
     bindings = <
 &none      &kp F      &kp D      &kp N     &kp I     &kp G        &kp G       &kp I      &kp N        &kp D      &kp F       &none
 &kp LCTRL  &kp S      &kp T      &kp H     &kp E     &kp O        &kp O       &kp E      &kp H        &kp T      &kp S       &kp RCTRL
-&none      &kp C      &kp W      &kp R     &kp A     &kp U        &kp U       &kp A      &kp R        &kp W      &kp C       &none
-                                 &kp LGUI  &mo 6     &kp LSHFT    &kp RSHFT   &mo 6      &kp RGUI
+&kp LSHFT  &kp C      &kp W      &kp R     &kp A     &kp U        &kp U       &kp A      &kp R        &kp W      &kp C       &kp RSHFT
+                                 &kp LGUI  &mo 6     &kp SPACE    &kp SPACE   &mo 6      &kp RGUI
     >;
 };
 
