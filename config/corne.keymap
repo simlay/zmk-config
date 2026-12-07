@@ -182,7 +182,7 @@
         l_ko {
             timeout-ms = <50>;
             key-positions = <3 4>;
-            layers = <0 10>;
+            layers = <0 9>;
             bindings = <&to 5>;
         };
         l_mouse {
@@ -193,7 +193,7 @@
         };
         r_ko {
             timeout-ms = <50>;
-            layers = <0 10>;
+            layers = <0 9>;
             key-positions = <7 8>;
             bindings = <&to 5>;
         };
