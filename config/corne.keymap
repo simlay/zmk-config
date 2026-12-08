@@ -97,19 +97,6 @@
             bindings = <&kp SPACE>;
         };
         */
-
-        mo_nav {
-            timeout-ms = <50>;
-            key-positions = <38 39>; // Replace with the indices of your two keys
-            layers = <0>;
-            bindings = <&mo 3>;
-        };
-        mo_layer_old {
-            timeout-ms = <50>;
-            key-positions = <37 40>; // Replace with the indices of your two keys
-            layers = <0>;
-            bindings = <&mo 4>;
-        };
         l_mb3 {
             timeout-ms = <50>;
             key-positions = <37 38>; // Replace with the indices of your two keys
@@ -218,6 +205,19 @@
             key-positions = <24 36 37>; // Replace with the indices of your two keys
             layers = <5>;
             bindings = <&mo 10>;
+        };
+
+        mo_nav {
+            timeout-ms = <50>;
+            key-positions = <38 39>; // Replace with the indices of your two keys
+            layers = <0>;
+            bindings = <&mo 3>;
+        };
+        mo_layer_old {
+            timeout-ms = <50>;
+            key-positions = <37 40>; // Replace with the indices of your two keys
+            layers = <0>;
+            bindings = <&mo 4>;
         };
     };
     keymap {
